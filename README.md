@@ -12,7 +12,7 @@ They are shared as they were used, for transparency and reproducibility. A clean
 |---|---|
 | `Macro_colocalization_analysis_V2.ijm` | Colocalization analysis of up to four fluorescence channels (thresholded masks, particle counting per region). |
 | `Macro_measure_area_proteins_V2.ijm` | Measurement of the stained area (area fraction) of protein markers per region. |
-| `Macro_protein_area_analysis_final_v10.ijm` | Main macro of the ColArea2D tool: batch analysis of a folder of images, definition of the zones of interest (injury, remote, peri-injury, etc.), segmentation of the particles of interest (threshold or Weka) and readout per zone (surface area or colocalization). |
+| `Macro_protein_area_analysis_final.ijm` | Main macro of the ColArea2D tool: batch analysis of a folder of images, definition of the zones of interest (injury, remote, peri-injury, etc.), segmentation of the particles of interest (threshold or Weka) and readout per zone (surface area or colocalization). |
 | `ColArea2D/function/setWindowsLocation.ijm` | Helper: functions to place the Fiji windows (B&C, Threshold, Log, ROI Manager) on the screen. |
 | `ColArea2D/function/DrawAreaOfInterest.ijm` | Helper: control image of the zones of interest (outline and name of each zone) and area of each zone. |
 | `ColArea2D/function/MakeReadoutColoc.ijm` | Helper: colocalization readout of one zone (particles of the main channel positive for each other channel and each combination of channels). |
